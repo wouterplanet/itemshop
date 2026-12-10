@@ -1,52 +1,52 @@
 [
   {
-    "url": "birthday/bday_aliens.png",
-    "name": "Birthday Alien Celebration",
-    "valuePrice": 3000,
-    "tier": "Rare",
-    "isSold": true,
-    "id": 33,
-    "discountPercentage": 0.12,
-    "finalPrice": 2640
-  },
-  {
     "url": "birthday/bday_ship2.png",
     "name": "Birthday Party Ship 2",
     "valuePrice": 1000,
     "tier": "Epic",
     "isSold": true,
     "id": 32,
-    "discountPercentage": 0.13,
-    "finalPrice": 870
+    "discountPercentage": 0.23,
+    "finalPrice": 770
   },
   {
-    "url": "whimsical/whimsical-space20.png",
-    "name": "Planet Nova Sagi",
+    "url": "whimsical/whimsical-space4.png",
+    "name": "Odesa Mine Station",
     "valuePrice": 100,
     "tier": "Common",
     "isSold": true,
-    "id": 27,
-    "discountPercentage": 0.46,
-    "finalPrice": 54
+    "id": 11,
+    "discountPercentage": 0.43,
+    "finalPrice": 58
   },
   {
-    "url": "whimsical/whimsical-space5.png",
-    "name": "Planet Aurora",
-    "valuePrice": 80,
+    "url": "whimsical/whimsical-space9.png",
+    "name": "Planet Rex A.U",
+    "valuePrice": 150,
+    "tier": "Uncommon",
+    "isSold": true,
+    "id": 16,
+    "discountPercentage": 0.5,
+    "finalPrice": 75
+  },
+  {
+    "url": "birthday/bday_aliens.png",
+    "name": "Birthday Alien Celebration",
+    "valuePrice": 3000,
+    "tier": "Rare",
+    "isSold": true,
+    "id": 33,
+    "discountPercentage": 0.17,
+    "finalPrice": 2490
+  },
+  {
+    "url": "whimsical/whimsical-space1.png",
+    "name": "Planet Noctis",
+    "valuePrice": 100,
     "tier": "Common",
     "isSold": true,
-    "id": 12,
-    "discountPercentage": 0.27,
+    "id": 8,
+    "discountPercentage": 0.42,
     "finalPrice": 59
-  },
-  {
-    "url": "whimsical/whimsical-space12.png",
-    "name": "Launch of Odesa Mission One",
-    "valuePrice": 100,
-    "tier": "Common",
-    "isSold": true,
-    "id": 19,
-    "discountPercentage": 0.22,
-    "finalPrice": 78
   }
 ]
