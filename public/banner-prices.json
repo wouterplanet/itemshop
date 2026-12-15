@@ -1,43 +1,33 @@
 [
   {
-    "url": "winter/winter4.png",
-    "name": "Winter Banner 4",
-    "valuePrice": 200,
-    "tier": "Common",
-    "isSold": true,
-    "id": 15,
-    "discountPercentage": 0.43,
-    "finalPrice": 115
-  },
-  {
-    "url": "space/space9.png",
-    "name": "space banner 9",
-    "valuePrice": 100,
-    "tier": "Common",
-    "isSold": true,
-    "id": 24,
-    "discountPercentage": 0.44,
-    "finalPrice": 57
-  },
-  {
-    "url": "space/space8.png",
-    "name": "space banner 8",
-    "valuePrice": 150,
-    "tier": "Common",
-    "isSold": true,
-    "id": 23,
-    "discountPercentage": 0.59,
-    "finalPrice": 62
-  },
-  {
     "url": "space/space6.png",
     "name": "space banner 6",
     "valuePrice": 800,
     "tier": "Epic",
     "isSold": true,
     "id": 21,
-    "discountPercentage": 0.2,
-    "finalPrice": 640
+    "discountPercentage": 0.16,
+    "finalPrice": 672
+  },
+  {
+    "url": "winter/winter3.png",
+    "name": "Winter Banner 3",
+    "valuePrice": 200,
+    "tier": "Common",
+    "isSold": true,
+    "id": 14,
+    "discountPercentage": 0.66,
+    "finalPrice": 68
+  },
+  {
+    "url": "winter/winter4.png",
+    "name": "Winter Banner 4",
+    "valuePrice": 200,
+    "tier": "Common",
+    "isSold": true,
+    "id": 15,
+    "discountPercentage": 0.26,
+    "finalPrice": 148
   },
   {
     "url": "winter/winter1.png",
@@ -46,7 +36,17 @@
     "tier": "Common",
     "isSold": true,
     "id": 12,
-    "discountPercentage": 0.3,
-    "finalPrice": 140
+    "discountPercentage": 0.49,
+    "finalPrice": 102
+  },
+  {
+    "url": "space/space8.png",
+    "name": "space banner 8",
+    "valuePrice": 150,
+    "tier": "Common",
+    "isSold": true,
+    "id": 23,
+    "discountPercentage": 0.27,
+    "finalPrice": 110
   }
 ]
