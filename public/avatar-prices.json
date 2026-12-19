@@ -1,23 +1,43 @@
 [
   {
+    "url": "whimsical/whimsical-space7.png",
+    "name": "Planet Solaris X",
+    "valuePrice": 150,
+    "tier": "Common",
+    "isSold": true,
+    "id": 14,
+    "discountPercentage": 0.59,
+    "finalPrice": 62
+  },
+  {
+    "url": "whimsical/whimsical-space10.png",
+    "name": "Planet Nova Aurelia",
+    "valuePrice": 200,
+    "tier": "Rare",
+    "isSold": true,
+    "id": 17,
+    "discountPercentage": 0.06,
+    "finalPrice": 188
+  },
+  {
     "url": "whimsical/whimsical-space16.png",
     "name": "Planet Lunaria V",
     "valuePrice": 150,
     "tier": "Uncommon",
     "isSold": true,
     "id": 23,
-    "discountPercentage": 0.43,
-    "finalPrice": 86
+    "discountPercentage": 0.39,
+    "finalPrice": 92
   },
   {
-    "url": "whimsical/whimsical-space8.png",
-    "name": "Planet Palari",
-    "valuePrice": 100,
+    "url": "whimsical/whimsical-space2.png",
+    "name": "Planet Lunaris III",
+    "valuePrice": 80,
     "tier": "Common",
     "isSold": true,
-    "id": 15,
-    "discountPercentage": 0.63,
-    "finalPrice": 37
+    "id": 9,
+    "discountPercentage": 0.51,
+    "finalPrice": 40
   },
   {
     "url": "whimsical/whimsical-space19.png",
@@ -26,27 +46,7 @@
     "tier": "Common",
     "isSold": true,
     "id": 26,
-    "discountPercentage": 0.33,
-    "finalPrice": 67
-  },
-  {
-    "url": "whimsical/whimsical-space14.png",
-    "name": "Planet Lunaris",
-    "valuePrice": 150,
-    "tier": "Common",
-    "isSold": true,
-    "id": 21,
-    "discountPercentage": 0.35,
-    "finalPrice": 98
-  },
-  {
-    "url": "whimsical/whimsical-space4.png",
-    "name": "Odesa Mine Station",
-    "valuePrice": 100,
-    "tier": "Common",
-    "isSold": true,
-    "id": 11,
-    "discountPercentage": 0.39,
-    "finalPrice": 61
+    "discountPercentage": 0.62,
+    "finalPrice": 38
   }
 ]
