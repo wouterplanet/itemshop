@@ -1,23 +1,33 @@
 [
   {
-    "url": "whimsical/whimsical-space7.png",
-    "name": "Planet Solaris X",
-    "valuePrice": 150,
-    "tier": "Common",
+    "url": "birthday/bday_ship.png",
+    "name": "Birthday Party Ship",
+    "valuePrice": 1500,
+    "tier": "Rare",
     "isSold": true,
-    "id": 14,
-    "discountPercentage": 0.38,
-    "finalPrice": 93
+    "id": 31,
+    "discountPercentage": 0.19,
+    "finalPrice": 1215
   },
   {
-    "url": "birthday/bday_ship2.png",
-    "name": "Birthday Party Ship 2",
-    "valuePrice": 1000,
-    "tier": "Epic",
+    "url": "whimsical/whimsical-space19.png",
+    "name": "Planet Ronan",
+    "valuePrice": 100,
+    "tier": "Common",
     "isSold": true,
-    "id": 32,
-    "discountPercentage": 0.22,
-    "finalPrice": 780
+    "id": 26,
+    "discountPercentage": 0.27,
+    "finalPrice": 73
+  },
+  {
+    "url": "whimsical/whimsical-space3.png",
+    "name": "Odesa Space Station",
+    "valuePrice": 150,
+    "tier": "Uncommon",
+    "isSold": true,
+    "id": 10,
+    "discountPercentage": 0.32,
+    "finalPrice": 102
   },
   {
     "url": "whimsical/whimsical-space8.png",
@@ -26,27 +36,17 @@
     "tier": "Common",
     "isSold": true,
     "id": 15,
-    "discountPercentage": 0.68,
-    "finalPrice": 32
+    "discountPercentage": 0.48,
+    "finalPrice": 52
   },
   {
-    "url": "whimsical/whimsical-space12.png",
-    "name": "Launch of Odesa Mission One",
-    "valuePrice": 100,
+    "url": "whimsical/whimsical-space15.png",
+    "name": "Space Ranger I",
+    "valuePrice": 80,
     "tier": "Common",
     "isSold": true,
-    "id": 19,
-    "discountPercentage": 0.58,
-    "finalPrice": 43
-  },
-  {
-    "url": "whimsical/whimsical-space17.png",
-    "name": "Floating Astronaut",
-    "valuePrice": 100,
-    "tier": "Common",
-    "isSold": true,
-    "id": 24,
-    "discountPercentage": 0.63,
-    "finalPrice": 37
+    "id": 22,
+    "discountPercentage": 0.23,
+    "finalPrice": 62
   }
 ]
