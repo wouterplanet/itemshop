@@ -1,52 +1,52 @@
 [
   {
-    "url": "whimsical/whimsical-space14.png",
-    "name": "Planet Lunaris",
-    "valuePrice": 150,
-    "tier": "Common",
-    "isSold": true,
-    "id": 21,
-    "discountPercentage": 0.3,
-    "finalPrice": 105
-  },
-  {
-    "url": "whimsical/whimsical-space19.png",
-    "name": "Planet Ronan",
-    "valuePrice": 100,
-    "tier": "Common",
-    "isSold": true,
-    "id": 26,
-    "discountPercentage": 0.57,
-    "finalPrice": 44
-  },
-  {
     "url": "whimsical/whimsical-space16.png",
     "name": "Planet Lunaria V",
     "valuePrice": 150,
     "tier": "Uncommon",
     "isSold": true,
     "id": 23,
-    "discountPercentage": 0.55,
-    "finalPrice": 68
+    "discountPercentage": 0.35,
+    "finalPrice": 98
   },
   {
-    "url": "whimsical/whimsical-space13.png",
-    "name": "Shooting Stars",
-    "valuePrice": 900,
-    "tier": "Epic",
-    "isSold": true,
-    "id": 20,
-    "discountPercentage": 0.13,
-    "finalPrice": 783
-  },
-  {
-    "url": "whimsical/whimsical-space7.png",
-    "name": "Planet Solaris X",
-    "valuePrice": 150,
+    "url": "whimsical/whimsical-space5.png",
+    "name": "Planet Aurora",
+    "valuePrice": 80,
     "tier": "Common",
     "isSold": true,
-    "id": 14,
+    "id": 12,
+    "discountPercentage": 0.41,
+    "finalPrice": 48
+  },
+  {
+    "url": "whimsical/whimsical-space17.png",
+    "name": "Floating Astronaut",
+    "valuePrice": 100,
+    "tier": "Common",
+    "isSold": true,
+    "id": 24,
     "discountPercentage": 0.4,
-    "finalPrice": 90
+    "finalPrice": 60
+  },
+  {
+    "url": "whimsical/whimsical-space2.png",
+    "name": "Planet Lunaris III",
+    "valuePrice": 80,
+    "tier": "Common",
+    "isSold": true,
+    "id": 9,
+    "discountPercentage": 0.61,
+    "finalPrice": 32
+  },
+  {
+    "url": "whimsical/whimsical-space20.png",
+    "name": "Planet Nova Sagi",
+    "valuePrice": 100,
+    "tier": "Common",
+    "isSold": true,
+    "id": 27,
+    "discountPercentage": 0.28,
+    "finalPrice": 72
   }
 ]
